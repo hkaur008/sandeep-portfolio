@@ -1,0 +1,34 @@
+.contact-section {
+  margin-top: 40px;
+}
+
+.contact-list.contact-big {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 1.15em;
+}
+
+.contact-list.contact-big li {
+  margin-bottom: 12px;
+  color: #111;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.contact-icon {
+  font-size: 1.18em;
+  margin-right: 6px;
+}
+
+.contact-list.contact-big a {
+  color: #0000ee;
+  text-decoration: underline;
+  word-break: break-all;
+}
+
+.contact-list.contact-big a:hover,
+.contact-list.contact-big a:focus {
+  color: #b7804b;
+}

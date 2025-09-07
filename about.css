@@ -1,0 +1,58 @@
+.about-section h1 {
+  margin-top: 0;
+  color: var(--medium-brown);
+}
+
+.about-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 32px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+  background: var(--pale-pink);
+  padding: 24px 18px;
+  border-radius: 12px;
+  border: 1px solid #eee2d7;
+}
+
+.profile-img {
+  width: 180px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid var(--sage-green);
+  background: var(--off-white);
+}
+
+.about-details {
+  flex: 1;
+  min-width: 230px;
+}
+
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0;
+}
+
+.contact-list li {
+  margin-bottom: 6px;
+  font-size: 1rem;
+  color: var(--navbar-text);
+}
+
+.download-btn {
+  display: inline-block;
+  padding: 8px 16px;
+  background: var(--medium-brown);
+  color: #fff;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.2s;
+  margin-right: 8px;
+}
+
+.download-btn:hover {
+  background: #a96d37;
+}

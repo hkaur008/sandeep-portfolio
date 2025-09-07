@@ -1,0 +1,132 @@
+:root {
+  --sage-green: #a9bca5;
+  --off-white: #f6f3ea;
+  --pale-pink: #ead9d1;
+  --medium-brown: #b7804b;
+  --navbar-text: #62492d;
+  --navbar-active-bg: #b7804b;
+  --navbar-active-text: #fff;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: var(--off-white);
+  color: #222;
+}
+
+header {
+  background: var(--sage-green);
+  border-bottom: 2px solid var(--medium-brown);
+}
+
+.colorful-navbar {
+  background: var(--sage-green);
+  box-shadow: 0 4px 14px 0 rgba(185, 128, 75, 0.08);
+  padding: 0;
+}
+
+.colorful-navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.colorful-navbar .nav-link {
+  display: inline-block;
+  text-decoration: none;
+  color: var(--navbar-text);
+  background: var(--pale-pink);
+  font-size: 1.1rem;
+  padding: 12px 22px;
+  border-radius: 30px;
+  font-weight: 500;
+  margin: 10px 0;
+  transition: 
+    background 0.2s,
+    color 0.2s,
+    box-shadow 0.22s,
+    transform 0.14s;
+  box-shadow: 0 2px 8px 0 rgba(185,128,75,0.04);
+  border: 2px solid transparent;
+}
+
+.colorful-navbar .nav-link:hover,
+.colorful-navbar .nav-link.active {
+  background: var(--medium-brown);
+  color: var(--navbar-active-text);
+  border-color: var(--medium-brown);
+  box-shadow: 0 3px 12px 0 rgba(185,128,75,0.12);
+  transform: translateY(-2px) scale(1.04);
+}
+
+main {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 20px;
+  background: var(--off-white);
+  border-radius: 18px;
+  box-shadow: 0 2px 12px 0 rgba(185,128,75,0.09);
+}
+
+.about-section h1 {
+  margin-top: 0;
+  color: var(--medium-brown);
+}
+
+.about-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 32px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+  background: var(--pale-pink);
+  padding: 24px 18px;
+  border-radius: 12px;
+  border: 1px solid #eee2d7;
+}
+
+.profile-img {
+  width: 180px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid var(--sage-green);
+  background: var(--off-white);
+}
+
+.about-details {
+  flex: 1;
+  min-width: 230px;
+}
+
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0;
+}
+
+.contact-list li {
+  margin-bottom: 6px;
+  font-size: 1rem;
+  color: var(--navbar-text);
+}
+
+.download-btn {
+  display: inline-block;
+  padding: 8px 16px;
+  background: var(--medium-brown);
+  color: #fff;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.2s;
+  margin-right: 8px;
+}
+
+.download-btn:hover {
+  background: #a96d37;
+}

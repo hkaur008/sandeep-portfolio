@@ -1,0 +1,41 @@
+.resume-section {
+  margin-top: 32px;
+  color: #111;
+  font-family: inherit;
+}
+.resume-title {
+  margin-bottom: 8px;
+  font-size: 1.6em;
+  font-weight: bold;
+  color: #111;
+}
+.resume-desc {
+  margin-bottom: 10px;
+  color: #111;
+}
+.resume-example {
+  margin-bottom: 4px;
+  font-size: 1.08em;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #111;
+}
+.resume-download {
+  margin-bottom: 0;
+  font-size: 1.08em;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.resume-icon {
+  font-size: 1.1em;
+}
+.resume-download a {
+  color: #0000ee;
+  text-decoration: underline;
+}
+.resume-download a:hover,
+.resume-download a:focus {
+  color: #b7804b;
+}
